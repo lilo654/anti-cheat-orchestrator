@@ -1,0 +1,26 @@
+{
+  "name": "anti-cheat-orchestrator",
+  "version": "0.1.0-alpha.0",
+  "license": "Apache-2.0",
+  "description": "Unstable alpha. Disposable sandboxed workers; only a verification gate can mark a subtask done.",
+  "type": "module",
+  "bin": {
+    "orchestrator": "./dist/src/cli.js"
+  },
+  "exports": {
+    ".": "./dist/src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:web": "npm --prefix web install && npm --prefix web run build",
+    "test": "tsc -p tsconfig.json && node --test --test-reporter spec dist/test/*.test.js",
+    "start": "node dist/src/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "typescript": "^5.8.3"
+  }
+}

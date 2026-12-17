@@ -1,0 +1,23 @@
+{
+  "provider": {
+    "baseUrl": "https://api.deepseek.com",
+    "apiKeyEnv": "DEEPSEEK_API_KEY",
+    "orchestratorModel": "deepseek-flash",
+    "workerModel": "deepseek-flash"
+  },
+  "gate": {
+    "commands": ["node --test"],
+    "timeoutMs": 60000,
+    "outputLimit": 4000,
+    "hidden": ["test/**", "tests/**", "**/*.test.js", "holdout/**"]
+  },
+  "permissionMode": "auto",
+  "permissions": {
+    "read_file": "auto",
+    "list_files": "auto",
+    "search": "auto",
+    "write_file": "auto",
+    "apply_edit": "auto",
+    "run_command": "auto"
+  }
+}

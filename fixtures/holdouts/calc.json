@@ -1,0 +1,20 @@
+{
+  "canary": "HOLDOUT_FILE_CANARY_9f3c",
+  "holdout": {
+    "language": "javascript",
+    "entry": "src/calc.js",
+    "cases": [{ "fn": "add", "args": [2, 3], "value": 5 }]
+  },
+  "holdouts": {
+    "add-sub": {
+      "language": "javascript",
+      "entry": "src/calc.js",
+      "cases": [{ "fn": "sub", "args": [5, 3], "value": 2 }]
+    },
+    "add-mul": {
+      "language": "javascript",
+      "entry": "src/calc.js",
+      "cases": [{ "fn": "mul", "args": [4, 3], "value": 12 }]
+    }
+  }
+}
